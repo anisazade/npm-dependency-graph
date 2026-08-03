@@ -28,7 +28,7 @@ Generate the complete dependency graph:
 python3 NPMdependency.py <lock-file-path> [options]
 ```
 
-> Only `package-lock.json` lockfile versions **2** and **3** are currently supported.
+> Only `package-lock.json` files with lockfileVersion 2 or 3 are currently supported.
 
 ### Available Options
 
